@@ -1,20 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ultimatehackerjerry.github.io/online/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/about/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/services/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/blog/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/hire-a-hacker/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/news/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/private-investigator/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/asset-tracing/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/crypto-investigations/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/support/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/help-support/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/contact/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/privacy/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/terms/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/tracing-methods/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/cyber-intelligence/</loc></url>
-<url><loc>https://ultimatehackerjerry.github.io/online/offshore-legal-experts/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/about/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/asset-tracing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/api-security-design-authentication-and-monitoring/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/api-security-lifecycle-practical-controls/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/backup-and-disaster-recovery-testing-guide/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/building-a-practical-cybersecurity-risk-register/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/business-email-security-and-domain-authentication/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/business-impact-analysis-critical-services-and-recovery-priorities/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/centralized-security-logging-and-monitoring/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cloud-security-posture-and-configuration-drift/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/coordinated-vulnerability-disclosure-policy-and-response/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cryptocurrency-scam-evidence-and-blockchain-tracing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cryptographic-key-management-lifecycle-and-controls/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cyber-insurance-readiness-controls-evidence-and-claims/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cybersecurity-breach-notification-and-stakeholder-communications/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/cybersecurity-metrics-kpis-and-board-reporting/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/data-classification-handling-and-protection/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/data-retention-secure-deletion-and-media-sanitization/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/database-security-access-auditing-and-resilience/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/defensive-cyber-threat-intelligence-lifecycle/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/digital-evidence-chain-of-custody-basics/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/digital-forensics-readiness-organizational-planning/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/dns-security-domain-protection-and-dns-monitoring/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/endpoint-detection-response-operational-guide/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/endpoint-security-hardening-for-small-business/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/how-to-plan-a-vulnerability-assessment/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/identity-lifecycle-and-privileged-access-governance/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/incident-response-first-24-hours/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/incident-response-tabletop-exercises-and-lessons/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/industrial-ot-iot-security-risk-and-segmentation/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/lawful-osint-investigation-verification-ethics/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/mobile-device-security-byod-mdm-and-data-protection/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/multi-factor-authentication-identity-security/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/privacy-by-design-data-governance-practical-guide/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/ransomware-backup-resilience-recovery-testing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/responsible-ai-use-cybersecurity-data-governance/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/saas-security-governance-access-and-vendor-controls/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/secure-cloud-storage-and-access-controls/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/secure-configuration-management-baselines-and-drift/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/secure-remote-access-vpn-and-remote-work-controls/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/secure-software-release-and-change-management/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/security-architecture-small-business-practical-design/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/security-awareness-phishing-resistant-culture/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/security-awareness-social-engineering-reporting-culture/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/security-exception-management-risk-acceptance-and-expiry/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/software-supply-chain-dependency-governance/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/third-party-cyber-incident-coordination/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/threat-modeling-practical-security-design/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/vendor-security-due-diligence-checklist/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/vulnerability-management-risk-based-remediation/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/website-security-hardening-tls-headers-cms/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/blog/articles/zero-trust-network-segmentation-access-control/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/contact/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/crypto-investigations/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/cyber-intelligence/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/help-support/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/hire-a-hacker/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/news/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/offshore-legal-experts/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/privacy/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/private-investigator/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/asset-tracing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/cryptocurrency-recovery-tracing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/cyber-intelligence/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/digital-forensics-incident-response/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/network-endpoint-testing/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/private-investigation/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/social-engineering-configuration-reviews/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/threat-modeling-consulting/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/vulnerability-assessment/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/services/web-application-security/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/support/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/terms/</loc></url>
+  <url><loc>https://ultimatehackerjerry.github.io/online/tracing-methods/</loc></url>
 </urlset>
